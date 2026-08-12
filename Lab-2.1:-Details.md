@@ -110,3 +110,19 @@ share a name.
 - 4. MAC address — in the vif line, set a unique MAC using the Xen prefix, e.g.
 mac=00:16:3e:00:00:01 for clone1 and ...:02 for clone2.
 
+## Task 10: Launch the clones
+<img width="677" height="163" alt="image" src="https://github.com/user-attachments/assets/fbb1ee63-d83c-4b67-ad1c-1bfc8440697d" />
+
+## Part 5 — The identity problem, and how to fix it
+
+### Task 11: Individualize each clone
+<img width="688" height="124" alt="image" src="https://github.com/user-attachments/assets/e701517e-a8f9-4fa5-8b26-654bab016105" />
+
+- Set hostname and regenerated a unique machine id
+<img width="818" height="233" alt="image" src="https://github.com/user-attachments/assets/cd3b651a-4927-4ea4-9145-02146a4af2f4" />
+
+- Regenerated unique SSH host keys
+
+<img width="671" height="393" alt="image" src="https://github.com/user-attachments/assets/f6db24ec-28dd-4b06-9f8e-0658e4ddae88" />
+
+
