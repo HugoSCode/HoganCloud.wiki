@@ -125,4 +125,12 @@ mac=00:16:3e:00:00:01 for clone1 and ...:02 for clone2.
 
 <img width="671" height="393" alt="image" src="https://github.com/user-attachments/assets/f6db24ec-28dd-4b06-9f8e-0658e4ddae88" />
 
+## Part 6 — Automate it
+
+### Task 12: Write a clone-and-launch script
+<img width="1888" height="242" alt="image" src="https://github.com/user-attachments/assets/76758b8e-c68c-4fd4-acbb-d490f4354ff2" />
+
+<img width="919" height="220" alt="image" src="https://github.com/user-attachments/assets/c4013984-317f-4eec-ab1b-69c70e43ff14" />
+
+- Automated creation of a clone 
 
