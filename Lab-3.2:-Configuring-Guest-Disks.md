@@ -66,18 +66,18 @@
 ## Part 6 — Moving the volume to another guest
 
 ### Task 8: Hand the volume off, cleanly
-<img width="535" height="57" alt="image" src="https://github.com/user-attachments/assets/341cac8a-5968-47db-9952-8d269898a99b" />
+<img width="535" height="auto" alt="image" src="https://github.com/user-attachments/assets/341cac8a-5968-47db-9952-8d269898a99b" />
 
-<img width="797" height="85" alt="image" src="https://github.com/user-attachments/assets/f12a5a87-10bb-47db-b174-70bf4609d175" />
+<img width="797" height="auto" alt="image" src="https://github.com/user-attachments/assets/f12a5a87-10bb-47db-b174-70bf4609d175" />
 
-<img width="788" height="252" alt="image" src="https://github.com/user-attachments/assets/b9bd827b-f23d-4da1-83e8-8aa1407756fe" />
+<img width="788" height="auto" alt="image" src="https://github.com/user-attachments/assets/b9bd827b-f23d-4da1-83e8-8aa1407756fe" />
 
 - Added second disk to clone2 config file
 
-<img width="793" height="104" alt="image" src="https://github.com/user-attachments/assets/05d46329-4136-4416-854d-08f2b995a2f5" />
+<img width="793" height="auto" alt="image" src="https://github.com/user-attachments/assets/05d46329-4136-4416-854d-08f2b995a2f5" />
 
 
-<img width="787" height="89" alt="image" src="https://github.com/user-attachments/assets/02ccb497-0670-4500-844c-26f094910cd4" />
+<img width="787" height="auto" alt="image" src="https://github.com/user-attachments/assets/02ccb497-0670-4500-844c-26f094910cd4" />
 
 - Run : `sudo mkdir /mnt/storage` Before mounting
 - Clone2 can access the shared file through the mount
