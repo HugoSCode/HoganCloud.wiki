@@ -93,4 +93,14 @@ pub key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC+9mJPbwTl26iEx6o02pYOzEfVSSz143i
 <img width="943" height="237" alt="image" src="https://github.com/user-attachments/assets/9f335c66-3793-4fd6-84f2-e84a8a738bb7" />
 
 - Have to stop lab here because we only got allocated 3 networks for the class 
-### 
+## Clean up
+
+**Either from CLI:**
+
+- openstack server delete smitht8-vm
+- openstack floating ip delete 103.250.243.2
+- openstack volume delete smitht8-vol
+
+**Or Dashboard**
+<img width="641" height="88" alt="image" src="https://github.com/user-attachments/assets/9ad7d01f-4450-40bf-8795-6fcb9f4510c4" />
+
