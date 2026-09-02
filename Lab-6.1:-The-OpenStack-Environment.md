@@ -93,7 +93,77 @@ pub key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC+9mJPbwTl26iEx6o02pYOzEfVSSz143i
 <img width="943" height="237" alt="image" src="https://github.com/user-attachments/assets/9f335c66-3793-4fd6-84f2-e84a8a738bb7" />
 
 - Have to stop lab here because we only got allocated 3 networks for the class 
+
+### Task 13: Create your network, subnet, and router
+<img width="705" height="621" alt="image" src="https://github.com/user-attachments/assets/4fa86243-5319-41bf-b372-56d9e839e3c2" />
+
+- Network created
+
+<img width="709" height="427" alt="image" src="https://github.com/user-attachments/assets/8dae1ec7-cd02-4818-b44c-c7e42775a143" />
+
+- Subnet created
+
+<img width="671" height="339" alt="image" src="https://github.com/user-attachments/assets/226c16cc-6e7c-423c-8a7d-48b2b30aeab7" />
+
+- router created
+
+<img width="812" height="45" alt="image" src="https://github.com/user-attachments/assets/51679d41-a89e-47d8-9091-4f38866a52e6" />
+
+- Router now connects subnet to the public gateway
+
+### Task 14: Launch the VM
+
+<img width="1246" height="914" alt="image" src="https://github.com/user-attachments/assets/cc94c055-8e81-4d78-967e-a71dae255edb" />
+
+### Task 15: Verify the instance came up
+<img width="872" height="341" alt="image" src="https://github.com/user-attachments/assets/c117ed2e-2b64-49f8-8e0a-5d75f1666bd8" />
+
+<img width="796" height="809" alt="image" src="https://github.com/user-attachments/assets/99b52149-30ec-4f40-b757-55d54b110edd" />
+
+### Task 16: Allocate and associate a floating IP
+<img width="711" height="355" alt="image" src="https://github.com/user-attachments/assets/dcaacdc7-0dad-4c6f-a162-ae145b2cc6e8" />
+
+### Task 17: Log in to your CLI-created VM
+<img width="684" height="600" alt="image" src="https://github.com/user-attachments/assets/18f0755a-5d75-4ab3-beac-7ed10b15c15b" />
+
+## Part 7 – The OpenStack SDK: Querying Your Environment in
+Python
+
+### Task 18: Create a working directory
+<img width="290" height="50" alt="image" src="https://github.com/user-attachments/assets/c3f3ca54-f4e9-4d5e-9802-7dd4054f0eb5" />
+
+### Task 19: Download a clouds.yaml file
+<img width="1090" height="82" alt="image" src="https://github.com/user-attachments/assets/641022e6-95e2-4017-b040-7818a91d1660" />
+
+<img width="875" height="85" alt="image" src="https://github.com/user-attachments/assets/0b007f1c-7f49-44bc-9f5c-13a61e603531" />
+
+### Task 20: Write a first connection script
+<img width="802" height="236" alt="image" src="https://github.com/user-attachments/assets/51fbbb4a-d9e5-4992-933f-f55a6c3ddbd6" />
+
+<img width="536" height="102" alt="image" src="https://github.com/user-attachments/assets/d0bb11d9-dfc6-4d9f-86c7-e9e7ee1431fa" />
+
+- Created instances displayed
+
+### Task 21: Search for one specific server by name
+
+<img width="655" height="282" alt="image" src="https://github.com/user-attachments/assets/c362e3b6-967e-469d-959a-4a9d5978e18a" />
+
+<img width="780" height="289" alt="image" src="https://github.com/user-attachments/assets/8f0837bc-0c5d-43d2-9f25-96a8bfd175f2" />
+
+### Task 22: Find your server and read its addresses
+<img width="582" height="276" alt="image" src="https://github.com/user-attachments/assets/e7746d8f-afb1-4b9b-a68b-1bebff0d88d9" />
+
+
+<img width="784" height="78" alt="image" src="https://github.com/user-attachments/assets/29a3c346-f5c7-43eb-ad6e-b5b429fab9a5" />
+
 ## Clean up
+
+### Task 23: Delete the CLI-created resources, in dependency order
+
+<img width="663" height="71" alt="image" src="https://github.com/user-attachments/assets/f6d32390-adde-40ec-873c-2ed2b1c01a3a" />
+
+### Task 24: Delete the dashboard-created resources
+
 
 **Either from CLI:**
 
